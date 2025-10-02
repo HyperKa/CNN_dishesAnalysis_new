@@ -1,4 +1,3 @@
-# image_analysis_cnn.py - ИСПРАВЛЕННАЯ ВЕРСИЯ
 import os
 import cv2
 import numpy as np
