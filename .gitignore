@@ -1,2 +1,4 @@
 # created by virtualenv automatically
 food_model.h5
+nutrition5k-key.json
+.venv/
